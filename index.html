@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grammatica Italiana</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Decorative Italian flag stripe -->
+  <div class="flag-stripe">
+    <div class="flag-green"></div>
+    <div class="flag-white"></div>
+    <div class="flag-red"></div>
+  </div>
+
+  <!-- Header: clicking the logo always goes home -->
+  <header class="header">
+    <div class="container">
+      <div class="logo" onclick="navigateTo('home')">
+        <span class="logo-emoji">🇮🇹</span>
+        <div>
+          <div class="logo-title">Grammatica Italiana</div>
+          <div class="logo-sub">Learn Italian Grammar</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- All views are rendered here by script.js -->
+  <main id="app" class="container"></main>
+
+  <footer class="footer">
+    <div class="container">
+      Buono studio! 🇮🇹 &nbsp;·&nbsp; Learn Italian grammar, one topic at a time.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
